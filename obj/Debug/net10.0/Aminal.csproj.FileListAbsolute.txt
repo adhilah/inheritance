@@ -1,0 +1,14 @@
+C:\Users\Athila\Desktop\.net\Aminal\bin\Debug\net10.0\Aminal.exe
+C:\Users\Athila\Desktop\.net\Aminal\bin\Debug\net10.0\Aminal.deps.json
+C:\Users\Athila\Desktop\.net\Aminal\bin\Debug\net10.0\Aminal.runtimeconfig.json
+C:\Users\Athila\Desktop\.net\Aminal\bin\Debug\net10.0\Aminal.dll
+C:\Users\Athila\Desktop\.net\Aminal\bin\Debug\net10.0\Aminal.pdb
+C:\Users\Athila\Desktop\.net\Aminal\obj\Debug\net10.0\Aminal.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Athila\Desktop\.net\Aminal\obj\Debug\net10.0\Aminal.AssemblyInfoInputs.cache
+C:\Users\Athila\Desktop\.net\Aminal\obj\Debug\net10.0\Aminal.AssemblyInfo.cs
+C:\Users\Athila\Desktop\.net\Aminal\obj\Debug\net10.0\Aminal.csproj.CoreCompileInputs.cache
+C:\Users\Athila\Desktop\.net\Aminal\obj\Debug\net10.0\Aminal.dll
+C:\Users\Athila\Desktop\.net\Aminal\obj\Debug\net10.0\refint\Aminal.dll
+C:\Users\Athila\Desktop\.net\Aminal\obj\Debug\net10.0\Aminal.pdb
+C:\Users\Athila\Desktop\.net\Aminal\obj\Debug\net10.0\Aminal.genruntimeconfig.cache
+C:\Users\Athila\Desktop\.net\Aminal\obj\Debug\net10.0\ref\Aminal.dll
